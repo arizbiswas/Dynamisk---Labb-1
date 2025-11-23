@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamisk - Labb 1</title>
+
+
+    <!--Ifall <script> skrivs i början i <head> utan <defer>, då körs JavaScript innan sidan hunnit laddas. 
+        vilket kan leda till att koden försöker använda element som ännu inte finns vilket blir fel.
+        Men om man lägger <script> längst ned i <body> så laddas hela sidan först och därefter körs JavaScript,
+        då finns allt på plats.-->
+    <!--Defer gör att webbläsaren hämtar JavaScript-filen medan HTML fortfarande läses in, men väntar med att
+    köra koden tills hela HTML-sidan är färdigladdad. Så med andra ord betyder de att vänta med att köra scripten
+     tills sidan har laddats in. Det gör att sidan laddas snabbare, undviker fel och så blir det renare struktur..-->
+   <script src="./script.js" defer ></script>
+</head>
+<body>
+    <h1>GIK339 - Labb 1</h1>
+
+
+
+</body>
+</html>
